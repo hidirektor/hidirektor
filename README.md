@@ -4,7 +4,7 @@
 <h1 align="center">I'm Halil İbrahim Direktör</h1>
 
 <p align="center">
-I build scalable backend, mobile, and IoT products with clean architecture and real-world impact.
+Tech Entrepreneur & End-to-End Engineer crafting scalable software, mobile, and IoT ventures.
 </p>
 
 <p align="center">
@@ -17,11 +17,10 @@ I build scalable backend, mobile, and IoT products with clean architecture and r
 
 ## About Me
 
-- Software Team Lead at **[Werover](https://github.com/searoversoftware)**
-- I build backend + mobile + IoT products that solve real-world problems
-- I enjoy scalable systems, clean APIs, and energy-efficient engineering
-- From STM32 boards to cloud services, I like shipping end-to-end
-- Always open to collaboration: **hidirektor@gmail.com**
+- Tech entrepreneur & founder turning ideas into real-world digital products
+- Shipping end-to-end across hardware and software — from STM32 firmware to cloud infrastructure
+- Focused on clean APIs, resilient architecture, and energy-efficient engineering
+- Always open to ventures, partnerships, and collaborations: **hidirektor@gmail.com**
 
 ## Open Source Projects
 
