@@ -38,18 +38,6 @@ I build scalable backend, mobile, and IoT products with clean architecture and r
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center">
-      <h3>ICARUS</h3>
-      <img src="https://img.shields.io/badge/Support_Status-Pending-brightgreen?style=flat-square" alt="Support Status: Supporting by BYST Energy" />
-      <img src="https://img.shields.io/badge/Project_Status-Ongoing-brightgreen?style=flat-square" alt="Project Status: Ongoing" />
-      <p><strong>Title:</strong> B2B Solar Energy & Portfolio Management Platform</p>
-      <p><strong>Summary:</strong> ICARUS is a modern B2B SaaS platform tailored for the solar energy (PV) industry. It enables companies to manage their organizations, assign dynamic team roles, and seamlessly curate personalized product portfolios (inverters, panels, etc.) from a centralized, global hardware catalog with custom pricing and inventory tracking.</p>
-    </td>
-  </tr>
-</table>
-
 </div>
 
 
